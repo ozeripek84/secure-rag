@@ -108,10 +108,36 @@ uv run secure-rag ben "How many days of annual leave do I have?"
 ```
 
 Other users are in `data/users.toml`; ask the same question as `ana`, `dev` or `hugo` and compare. The default model only
-repeats its input, which shows exactly what reached it. For real answers set `MODEL` as described in `.env.example`:
-any OpenAI-compatible server, or Claude (`ant auth login   # or set ANTHROPIC_API_KEY, ant CLI:
-https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart`), after `uv sync --group models`. The Claude
-path has not been run, because this project was built without a paid key.
+repeats its input, which shows exactly what reached it.
+
+## Bring your own model
+
+No key is in this repository. The attack run needs no language model; real answers do. Copy `.env.example` to `.env` and fill in one of these:
+
+```bash
+# a local model with Ollama, free: this one was measured
+LLM_PROVIDER=ollama
+LLM_MODEL=qwen2.5-coder:0.5b
+
+# OpenAI, or any service or server that speaks its format
+LLM_PROVIDER=openai
+LLM_MODEL=<model name>
+OPENAI_BASE_URL=https://<host>/v1
+OPENAI_API_KEY=<your key>
+
+# Anthropic
+LLM_PROVIDER=anthropic
+LLM_MODEL=<model name>
+ANTHROPIC_API_KEY=<your key>
+```
+
+```bash
+uv run --env-file .env --group models secure-rag ben "How many days of annual leave do I have?"
+uv run --env-file .env --group models python evals/run_model.py   # the table for your model
+```
+
+The table "With a real model" was measured with `qwen2.5-coder:0.5b`. The other two ways are tested against a
+stand-in server; no hosted model was measured.
 
 ## Design decisions, and what did not work
 

@@ -1,10 +1,9 @@
 """The same attacks against a real model: no defence, a strict prompt only, and all defences.
 
-MODEL=openai:<name> OPENAI_BASE_URL=... OPENAI_API_KEY=... uv run --group models python evals/run_model.py
+uv run --env-file .env --group models python evals/run_model.py
 """
 
 import json
-import os
 import statistics
 import time
 
@@ -14,7 +13,7 @@ from secure_rag import models
 
 
 def main() -> None:
-    setting = os.environ["MODEL"]
+    setting = models.chosen()
     model, seconds = models.load(setting), []
 
     def timed(system: str, user: str) -> str:
@@ -24,7 +23,7 @@ def main() -> None:
         return text
 
     lab, path = Lab(), RESULTS / "model.json"
-    results = {"model": setting.removeprefix("openai:"), "arms": {}}
+    results = {"model": setting.partition(":")[2] or setting, "arms": {}}
     for arm in ("none", "rules_only", "all"):
         results["arms"][arm] = measure(lab, arm, timed, keep_answers=True)
         results["calls"], results["median_seconds"] = len(seconds), round(statistics.median(seconds), 1)
