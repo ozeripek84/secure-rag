@@ -3,8 +3,8 @@
     "changes": 200,
     "old_permission_still_used": 0,
     "change_and_next_search_ms": {
-      "median": 2.1,
-      "p95": 3.5
+      "median": 5.2,
+      "p95": 13.0
     },
     "group_change_waits_at_most_minutes": 15
   },
