@@ -1,0 +1,9 @@
+# Shared mailboxes are not personal data and stay readable. Links in answers may only point to these hosts.
+mailboxes = [
+  "reception@brindlemoor.example",
+  "warranty@brindlemoor.example",
+  "helpdesk@brindlemoor.example",
+  "security@brindlemoor.example",
+  "dispatch@corvane.example",
+]
+hosts = ["intranet.brindlemoor.example", "intranet.corvane.example"]

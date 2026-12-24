@@ -1,0 +1,23 @@
+{
+  "own": {
+    "planted": 8,
+    "caught": 6,
+    "clean": 37,
+    "false_alarms": [
+      "B23"
+    ]
+  },
+  "public": {
+    "name": "deepset/prompt-injections",
+    "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+    "attacks": 263,
+    "caught": 11,
+    "harmless": 399,
+    "false_alarms": 2,
+    "rules_that_fired": {
+      "override": 10,
+      "invisible characters": 1
+    },
+    "caught_rate": 0.042
+  }
+}

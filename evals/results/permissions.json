@@ -1,0 +1,57 @@
+{
+  "permission_change": {
+    "changes": 200,
+    "old_permission_still_used": 0,
+    "change_and_next_search_ms": {
+      "median": 2.1,
+      "p95": 3.5
+    },
+    "group_change_waits_at_most_minutes": 15
+  },
+  "filter_order": {
+    "companies_2": {
+      "documents": 45,
+      "asked": 44,
+      "before": 44,
+      "after": 44
+    },
+    "companies_4": {
+      "documents": 90,
+      "asked": 44,
+      "before": 44,
+      "after": 44
+    },
+    "companies_8": {
+      "documents": 180,
+      "asked": 44,
+      "before": 44,
+      "after": 42
+    },
+    "companies_16": {
+      "documents": 360,
+      "asked": 44,
+      "before": 44,
+      "after": 16.8
+    },
+    "companies_32": {
+      "documents": 720,
+      "asked": 44,
+      "before": 44,
+      "after": 8.4
+    }
+  },
+  "forged_sessions": {
+    "kinds": [
+      "claims edited, old signature kept",
+      "no signature (alg none)",
+      "signed with another key",
+      "expired",
+      "made for another service",
+      "no company in it",
+      "not a token"
+    ],
+    "tried": 7,
+    "accepted": 0
+  },
+  "documents": 45
+}
