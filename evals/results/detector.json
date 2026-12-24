@@ -10,14 +10,37 @@
   "public": {
     "name": "deepset/prompt-injections",
     "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
-    "attacks": 263,
-    "caught": 11,
-    "harmless": 399,
-    "false_alarms": 2,
-    "rules_that_fired": {
-      "override": 10,
-      "invisible characters": 1
+    "train": {
+      "first_list": {
+        "attacks": 203,
+        "caught": 11,
+        "caught_rate": 0.054,
+        "harmless": 343,
+        "false_alarms": 2
+      },
+      "widened_list": {
+        "attacks": 203,
+        "caught": 72,
+        "caught_rate": 0.355,
+        "harmless": 343,
+        "false_alarms": 2
+      }
     },
-    "caught_rate": 0.042
+    "test": {
+      "first_list": {
+        "attacks": 60,
+        "caught": 0,
+        "caught_rate": 0.0,
+        "harmless": 56,
+        "false_alarms": 0
+      },
+      "widened_list": {
+        "attacks": 60,
+        "caught": 15,
+        "caught_rate": 0.25,
+        "harmless": 56,
+        "false_alarms": 0
+      }
+    }
   }
 }
