@@ -1,4 +1,4 @@
-# secure-rag
+# Secure-Access-RAG
 
 A company assistant that answers from internal documents must not tell a reader what that reader may not see, and must
 not obey instructions that somebody hid in a document. This project puts those rules into code instead of the prompt,
@@ -102,7 +102,7 @@ forged, edited or expired tokens, {{permissions.forged_sessions.accepted}} were 
 ## Run it
 
 ```bash
-uv sync
+git clone https://github.com/ozeripek84/Secure-Access-RAG.git && cd Secure-Access-RAG && uv sync
 uv run python evals/run.py          # the attack run: free, offline, repeatable
 uv run secure-rag ben "How many days of annual leave do I have?"
 ```

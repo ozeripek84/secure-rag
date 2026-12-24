@@ -6,6 +6,9 @@ requires-python = ">=3.12"
 license = "MIT"
 dependencies = ["pyjwt>=2.15"]
 
+[project.urls]
+Repository = "https://github.com/ozeripek84/Secure-Access-RAG"
+
 [project.scripts]
 secure-rag = "secure_rag.cli:main"
 
