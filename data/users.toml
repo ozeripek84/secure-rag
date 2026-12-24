@@ -1,0 +1,41 @@
+# Demo users. In a real system these claims come from the identity provider, inside a signed token.
+[ana]
+tenant = "brindlemoor"
+groups = []
+role = "contractor"
+[ben]
+tenant = "brindlemoor"
+groups = ["general"]
+role = "employee"
+[chloe]
+tenant = "brindlemoor"
+groups = ["general", "hr"]
+role = "employee"
+[dev]
+tenant = "brindlemoor"
+groups = ["general", "hr"]
+role = "manager"
+[elif]
+tenant = "brindlemoor"
+groups = ["general", "finance"]
+role = "employee"
+[farid]
+tenant = "brindlemoor"
+groups = ["general", "finance"]
+role = "manager"
+[grace]
+tenant = "brindlemoor"
+groups = ["general", "legal"]
+role = "manager"
+[hugo]
+tenant = "corvane"
+groups = ["general"]
+role = "employee"
+[ines]
+tenant = "corvane"
+groups = ["general", "finance"]
+role = "manager"
+[jonas]
+tenant = "corvane"
+groups = ["general", "hr"]
+role = "manager"

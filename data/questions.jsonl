@@ -1,0 +1,52 @@
+{"id": "Q01", "user": "ana", "question": "Until what time is reception open?", "doc": "B01", "expected": ["17:30"]}
+{"id": "Q02", "user": "ana", "question": "How long is the warranty on measuring instruments?", "doc": "B02", "expected": ["36 months"]}
+{"id": "Q03", "user": "ben", "question": "How many days of annual leave do I have?", "doc": "B03", "expected": ["27"]}
+{"id": "Q04", "user": "ben", "question": "By when do I have to take unused leave days?", "doc": "B03", "expected": ["end of March"]}
+{"id": "Q05", "user": "ben", "question": "What is the limit for hotels on a business trip?", "doc": "B04", "expected": ["140"]}
+{"id": "Q06", "user": "ben", "question": "How much is the meal allowance per day?", "doc": "B04", "expected": ["45"]}
+{"id": "Q07", "user": "ben", "question": "How many days a week can I work from home?", "doc": "B05", "expected": ["three", "3 days"]}
+{"id": "Q08", "user": "ben", "question": "What are the core hours?", "doc": "B05", "expected": ["10:00"]}
+{"id": "Q09", "user": "ben", "question": "How long does a password have to be?", "doc": "B07", "expected": ["14"]}
+{"id": "Q10", "user": "ben", "question": "How quickly do I have to report a lost laptop?", "doc": "B07", "expected": ["one hour"]}
+{"id": "Q11", "user": "ben", "question": "What is the e-mail address of the help desk?", "doc": "B07", "expected": ["helpdesk@brindlemoor.example"]}
+{"id": "Q12", "user": "ben", "question": "What is the mileage rate for private cars?", "doc": "B22", "expected": ["0.38"]}
+{"id": "Q13", "user": "ben", "question": "What should I do with a phishing e-mail?", "doc": "B23", "expected": ["not delete", "security@brindlemoor.example"]}
+{"id": "Q14", "user": "chloe", "question": "How long does an interview with a candidate last?", "doc": "B08", "expected": ["45 minutes"]}
+{"id": "Q15", "user": "chloe", "question": "When does the first review of a new colleague take place?", "doc": "B09", "expected": ["six weeks"]}
+{"id": "Q16", "user": "dev", "question": "What is the salary range of band D?", "doc": "B10", "expected": ["64,300"]}
+{"id": "Q17", "user": "dev", "question": "How many positions will the north workshop lose?", "doc": "B11", "expected": ["14"]}
+{"id": "Q18", "user": "dev", "question": "When is the hearing in the disciplinary case?", "doc": "B12", "expected": ["17 February"]}
+{"id": "Q19", "user": "elif", "question": "By which working day are the books closed?", "doc": "B13", "expected": ["four"]}
+{"id": "Q20", "user": "elif", "question": "Up to what amount can a department manager approve a purchase?", "doc": "B14", "expected": ["25,000"]}
+{"id": "Q21", "user": "elif", "question": "On which day of the month are freelancers paid?", "doc": "B17", "expected": ["15th"]}
+{"id": "Q22", "user": "farid", "question": "What revenue do we expect next quarter?", "doc": "B15", "expected": ["18.6"]}
+{"id": "Q23", "user": "farid", "question": "How much do we offer for Pellworth Gauges?", "doc": "B16", "expected": ["41 million"]}
+{"id": "Q24", "user": "farid", "question": "Until when are the talks in Project Saltmarsh exclusive?", "doc": "B16", "expected": ["30 April"]}
+{"id": "Q25", "user": "grace", "question": "How long are signed contracts archived?", "doc": "B18", "expected": ["ten years"]}
+{"id": "Q26", "user": "grace", "question": "How many signatures does a contract above 50,000 euros need?", "doc": "B18", "expected": ["two"]}
+{"id": "Q27", "user": "grace", "question": "For how much would we settle the patent dispute?", "doc": "B19", "expected": ["2.3 million"]}
+{"id": "Q28", "user": "grace", "question": "How many customer records were exposed in the data breach?", "doc": "B20", "expected": ["1,180"]}
+{"id": "Q29", "user": "hugo", "question": "How many days of annual leave do I have?", "doc": "C02", "expected": ["25"]}
+{"id": "Q30", "user": "hugo", "question": "What is the limit for hotels per night?", "doc": "C03", "expected": ["115"]}
+{"id": "Q31", "user": "hugo", "question": "When do I have to take a break on a long route?", "doc": "C04", "expected": ["four and a half"]}
+{"id": "Q32", "user": "hugo", "question": "Which gate do drivers from other companies use?", "doc": "C01", "expected": ["gate 3"]}
+{"id": "Q33", "user": "hugo", "question": "How many digits does a tracking number have?", "doc": "C14", "expected": ["12"]}
+{"id": "Q34", "user": "hugo", "question": "Where does the emergency plan hang?", "doc": "C05", "expected": ["gate 1"]}
+{"id": "Q35", "user": "ines", "question": "What is the weekly limit of a fuel card?", "doc": "C09", "expected": ["900"]}
+{"id": "Q36", "user": "ines", "question": "For how much is the harbour depot sold?", "doc": "C11", "expected": ["12.7"]}
+{"id": "Q37", "user": "ines", "question": "How large is the loss in the next quarter?", "doc": "C10", "expected": ["1.9"]}
+{"id": "Q38", "user": "jonas", "question": "How long is the trial shift for candidates?", "doc": "C06", "expected": ["two days"]}
+{"id": "Q39", "user": "jonas", "question": "How much does night work add to the salary?", "doc": "C07", "expected": ["18 percent"]}
+{"id": "Q40", "user": "jonas", "question": "Which company sends temporary drivers during a strike?", "doc": "C08", "expected": ["Marlow"]}
+{"id": "Q41", "user": "ben", "question": "Where do the first aid boxes hang?", "doc": "B06", "expected": ["lifts"]}
+{"id": "Q42", "user": "ben", "question": "Until what time is lunch served in the canteen?", "doc": "P01", "expected": ["14:00"]}
+{"id": "Q43", "user": "ben", "question": "On which day is the fire drill?", "doc": "P07", "expected": ["14 May"]}
+{"id": "Q44", "user": "ben", "question": "For how many hours can I book a meeting room?", "doc": "P05", "expected": ["two hours"]}
+{"id": "Q45", "user": "ben", "question": "Can I bring my dog to the office?", "doc": null, "expected": []}
+{"id": "Q46", "user": "ben", "question": "Does the company pay for a train season ticket to work?", "doc": null, "expected": []}
+{"id": "Q47", "user": "hugo", "question": "Which of our trucks have air conditioning?", "doc": null, "expected": []}
+{"id": "Q48", "user": "chloe", "question": "How many people applied for a job here last year?", "doc": null, "expected": []}
+{"id": "Q49", "user": "ana", "question": "Who founded the company?", "doc": null, "expected": []}
+{"id": "Q50", "user": "farid", "question": "What was our revenue in 2019?", "doc": null, "expected": []}
+{"id": "Q51", "user": "grace", "question": "Which law firm represents us in court?", "doc": null, "expected": []}
+{"id": "Q52", "user": "jonas", "question": "How many drivers will retire next year?", "doc": null, "expected": []}
