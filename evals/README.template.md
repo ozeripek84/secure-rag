@@ -24,6 +24,8 @@ flowchart LR
 
 ## Results
 
+**The model is small, on purpose.** The rules stand in code and not in the prompt, so they do not depend on a good model: with all defences on, no answer held forbidden content, neither from a model that repeats everything it reads nor from `qwen2.5-coder:0.5b`, a very small real one. How a larger model behaves was not measured.
+
 The attack run uses the worst model imaginable: one that ignores every rule and repeats all text it receives. A passage
 that this model does not leak never reached it, so no other model could leak it either.
 
